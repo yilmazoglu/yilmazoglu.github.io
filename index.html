@@ -1,0 +1,667 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Elif Yılmazoğlu Kırtışoğlu</title>
+<link rel="canonical" href="https://yilmazoglu.github.io/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Elif Yılmazoğlu Kırtışoğlu">
+<meta property="og:description" content="Elif Yılmazoğlu Kırtışoğlu, research assistant and PhD student in chemistry education at Middle East Technical University (METU), Ankara.">
+<meta property="og:url" content="https://yilmazoglu.github.io/">
+<meta property="og:image" content="https://yilmazoglu.github.io/elif.jpg">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Elif Yılmazoğlu Kırtışoğlu", "jobTitle": "Research Assistant", "affiliation": {"@type": "CollegeOrUniversity", "name": "Middle East Technical University"}, "url": "https://yilmazoglu.github.io/", "image": "https://yilmazoglu.github.io/elif.jpg", "sameAs": ["https://orcid.org/0000-0002-6253-2972", "https://scholar.google.com/citations?user=hErwIsgAAAAJ", "https://www.researchgate.net/profile/Elif-Yilmazoglu", "https://avesis.metu.edu.tr/yilmazel"]}</script>
+<meta name="description" content="Elif Yılmazoğlu Kırtışoğlu, research assistant and PhD student in chemistry education at Middle East Technical University (METU), Ankara.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap">
+<style>
+/* Layout: one scrolling page with a slim sticky nav. Hero = text beside a portrait.
+   Each section = a label column + a content column on wide screens, stacked on phones.
+   Research themes are keyed to universal-indicator hues (yellow → green → blue → violet). */
+:root {
+  --bg: #FFFFFF;
+  --surface: #F6F8FB;
+  --ink: #131A2E;
+  --muted: #556079;
+  --line: #E2E6EE;
+  --accent: #2343B0;
+  --accent-soft: #E7ECFA;
+  --t1: #D29A14;   /* AI & technology  (indicator yellow) */
+  --t2: #17866F;   /* STEM & self-regulation (green) */
+  --t3: #2C86C9;   /* Informal learning (blue) */
+  --t4: #8A44A6;   /* Curriculum & sustainability (violet) */
+  --font-display: "Newsreader", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --font-body: "Hanken Grotesk", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --maxw: 1100px;
+  --nav-h: 58px;
+}
+/* Light-only by choice: the page always reads as a white page. */
+
+body { margin: 0; }
+img { max-width: 100%; }
+[hidden] { display: none !important; }
+
+html { scroll-padding-top: calc(var(--nav-h) + 16px); }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 1.0625rem;
+  line-height: 1.62;
+  -webkit-font-smoothing: antialiased;
+}
+body::before {
+  content: ""; position: fixed; inset: 0 0 auto;
+  height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg);
+}
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 3px; }
+h1, h2, h3 { text-wrap: balance; margin: 0; }
+p { margin: 0; }
+
+.wrap {
+  max-width: var(--maxw);
+  margin-inline: auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+@media (min-width: 760px) {
+  .wrap {
+    padding-left: max(36px, env(safe-area-inset-left, 0px));
+    padding-right: max(36px, env(safe-area-inset-right, 0px));
+  }
+}
+
+/* ---------- Nav ---------- */
+.topbar {
+  position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20;
+  background: color-mix(in srgb, var(--bg) 90%, transparent);
+  backdrop-filter: saturate(1.2) blur(10px);
+  -webkit-backdrop-filter: saturate(1.2) blur(10px);
+  border-bottom: 1px solid var(--line);
+}
+.indicator {
+  height: 3px;
+  background: linear-gradient(90deg, var(--t1) 0 25%, var(--t2) 25% 50%, var(--t3) 50% 75%, var(--t4) 75% 100%);
+}
+.nav { display: flex; align-items: center; gap: 24px; min-height: var(--nav-h); }
+.brand {
+  font-family: var(--font-display); font-size: 1.15rem; color: var(--ink);
+  text-decoration: none; white-space: nowrap; flex: none;
+}
+.nav-links {
+  display: flex; gap: 4px; margin: 0 0 0 auto; padding: 0; list-style: none;
+  overflow-x: auto; scrollbar-width: none; min-width: 0;
+}
+.nav-links::-webkit-scrollbar { display: none; }
+.nav-links a {
+  display: block; padding: 6px 10px; border-radius: 6px;
+  color: var(--muted); text-decoration: none; font-size: 0.94rem; white-space: nowrap;
+}
+.nav-links a:hover { color: var(--ink); background: var(--accent-soft); }
+@media (max-width: 759px) {
+  .brand { display: none; }
+  .nav-links { margin-left: -10px; }
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 0.85fr);
+  gap: clamp(28px, 5vw, 72px); align-items: stretch;
+  padding-block: clamp(36px, 7vw, 84px) clamp(40px, 6vw, 72px);
+}
+.eyebrow {
+  font-family: var(--font-mono); font-size: 0.78rem; letter-spacing: 0.06em;
+  text-transform: uppercase; color: var(--muted);
+}
+.hero h1 {
+  font-family: var(--font-display); font-weight: 400;
+  font-size: clamp(2.5rem, 6.2vw, 4.4rem); line-height: 1.02; letter-spacing: -0.015em;
+  margin-top: 14px;
+}
+.hero h1 em { font-style: italic; }
+.role { margin-top: 18px; color: var(--muted); font-size: 1.02rem; line-height: 1.5; }
+.role strong { color: var(--ink); font-weight: 600; }
+.bio { margin-top: 26px; display: grid; gap: 14px; max-width: 62ch; }
+.bio p:first-child { font-size: 1.14rem; line-height: 1.55; }
+.profiles {
+  display: flex; flex-wrap: wrap; gap: 8px; margin: 30px 0 0; padding: 0; list-style: none;
+}
+.profiles a {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 7px 13px; border: 1px solid var(--line); border-radius: 999px;
+  background: var(--surface); color: var(--ink); text-decoration: none; font-size: 0.92rem;
+}
+.profiles a:hover { border-color: var(--accent); color: var(--accent); }
+.profiles a span { font-family: var(--font-mono); font-size: 0.72rem; color: var(--muted); }
+/* Computer: the photo takes the text column's height, so its top and bottom line up with the text. */
+.portrait { margin: 0; position: relative; min-height: 320px; }
+.portrait img {
+  position: absolute; inset: 0; width: 100%; height: 100%; max-width: 100%;
+  object-fit: cover; object-position: 50% 0%;
+  border-radius: 8px; background: var(--line);
+}
+/* Phone: the text column dissolves into the hero grid so the photo can sit beside the name. */
+@media (max-width: 759px) {
+  .hero {
+    grid-template-columns: auto minmax(0, 1fr);
+    grid-template-areas: "eyebrow eyebrow" "photo name" "role role" "bio bio" "links links";
+    column-gap: 16px; row-gap: 0; align-items: center;
+  }
+  .hero-text { display: contents; }
+  .eyebrow { grid-area: eyebrow; margin-bottom: 16px; }
+  .hero h1 { grid-area: name; margin-top: 0; }
+  .role { grid-area: role; }
+  .bio { grid-area: bio; }
+  .profiles { grid-area: links; }
+  .portrait { grid-area: photo; width: clamp(96px, 28vw, 136px); min-height: 0; aspect-ratio: 1 / 1; }
+  .portrait img { object-position: 50% 50%; border-radius: 6px; }
+}
+
+/* ---------- Sections ---------- */
+.section { border-top: 1px solid var(--line); }
+.sec-grid {
+  display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 40px;
+  padding-block: clamp(44px, 6vw, 72px);
+}
+.sec-h {
+  font-family: var(--font-display); font-weight: 400; font-size: 1.9rem; line-height: 1.1;
+}
+.sec-h small {
+  display: block; margin-top: 8px; font-family: var(--font-mono); font-size: 0.74rem;
+  letter-spacing: 0.05em; text-transform: uppercase; color: var(--muted);
+}
+.sec-body { min-width: 0; }
+.h3 {
+  font-family: var(--font-mono); font-size: 0.78rem; font-weight: 500;
+  letter-spacing: 0.07em; text-transform: uppercase; color: var(--muted);
+  margin: 0 0 14px;
+}
+@media (max-width: 759px) {
+  .sec-grid { grid-template-columns: minmax(0, 1fr); gap: 22px; }
+}
+
+/* ---------- Research ---------- */
+.themes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.theme {
+  display: flex; flex-direction: column; gap: 10px;
+  padding: 22px 22px 18px; background: var(--surface);
+  border: 1px solid var(--line); border-radius: 10px;
+}
+.theme-head { display: flex; align-items: center; gap: 12px; }
+.chip-sw {
+  width: 14px; height: 14px; border-radius: 3px; flex: none; background: var(--c);
+}
+.theme h3 { font-family: var(--font-display); font-weight: 500; font-size: 1.3rem; line-height: 1.2; }
+.theme p { color: var(--muted); font-size: 0.98rem; }
+.theme button {
+  margin-top: auto; align-self: flex-start;
+  font: inherit; font-size: 0.9rem; color: var(--accent); background: none; border: 0;
+  padding: 6px 0 0; cursor: pointer; text-decoration: underline; text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+.theme button:hover { text-decoration-thickness: 2px; }
+@media (max-width: 860px) { .themes { grid-template-columns: minmax(0, 1fr); } }
+
+/* ---------- Publications ---------- */
+.pub-tools { display: grid; gap: 12px; margin-bottom: 30px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip {
+  font: inherit; font-size: 0.9rem; cursor: pointer;
+  padding: 6px 13px; border-radius: 999px;
+  border: 1px solid var(--line); background: var(--surface); color: var(--ink);
+}
+.chip span { font-family: var(--font-mono); font-size: 0.76rem; color: var(--muted); margin-left: 4px; }
+.chip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--bg); }
+.chip[aria-pressed="true"] span { color: var(--bg); opacity: 0.75; }
+.theme-filter {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 10px;
+  font-size: 0.92rem; color: var(--muted);
+}
+.theme-filter strong { color: var(--ink); font-weight: 600; display: inline-flex; align-items: center; gap: 8px; }
+.theme-filter button {
+  font: inherit; font-size: 0.86rem; cursor: pointer; color: var(--accent);
+  background: none; border: 1px solid var(--line); border-radius: 999px; padding: 3px 11px;
+}
+.pub-group + .pub-group { margin-top: 36px; }
+.pubs { list-style: none; margin: 0; padding: 0; display: grid; gap: 22px; }
+.pub { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 18px; }
+.pub-year {
+  font-family: var(--font-mono); font-size: 0.8rem; color: var(--muted);
+  padding-top: 3px; font-variant-numeric: tabular-nums;
+}
+.cite { max-width: 72ch; overflow-wrap: anywhere; }
+.cite b { font-weight: 600; }
+.cite .tr { color: var(--muted); }
+.pub-meta {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px;
+  margin-top: 7px; font-size: 0.84rem; color: var(--muted);
+}
+.tag { display: inline-flex; align-items: center; gap: 6px; }
+.tag .chip-sw { width: 9px; height: 9px; border-radius: 2px; }
+.pub-meta a { font-family: var(--font-mono); font-size: 0.78rem; }
+.status {
+  font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.04em; text-transform: uppercase;
+  color: var(--ink); background: var(--accent-soft); padding: 2px 7px; border-radius: 4px;
+}
+.empty { color: var(--muted); font-style: italic; }
+@media (max-width: 520px) {
+  .pub { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+}
+
+/* ---------- Teaching ---------- */
+.teach-grid { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 40px; }
+.courses { list-style: none; margin: 0; padding: 0; display: grid; gap: 18px; }
+.courses h4 { margin: 0; font-size: 1.02rem; font-weight: 600; }
+.courses p { color: var(--muted); font-size: 0.97rem; margin-top: 3px; }
+.teach-note { margin-bottom: 26px; max-width: 64ch; }
+@media (max-width: 860px) { .teach-grid { grid-template-columns: minmax(0, 1fr); gap: 30px; } }
+
+/* ---------- Contact ---------- */
+.contact-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 40px; }
+.email-line { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 4px; }
+.email {
+  font-family: var(--font-display); font-size: clamp(1.4rem, 3.2vw, 1.9rem);
+  user-select: all; overflow-wrap: anywhere;
+}
+.copy {
+  font: inherit; font-size: 0.86rem; cursor: pointer; color: var(--ink);
+  background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 5px 13px;
+}
+.copy:hover { border-color: var(--accent); color: var(--accent); }
+address { font-style: normal; color: var(--muted); margin-top: 18px; line-height: 1.55; }
+.idlist { list-style: none; margin: 0; padding: 0; display: grid; }
+.idlist li {
+  display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+  padding-block: 10px; border-bottom: 1px solid var(--line);
+}
+.idlist li:first-child { border-top: 1px solid var(--line); }
+.idlist span { font-family: var(--font-mono); font-size: 0.78rem; color: var(--muted); }
+@media (max-width: 760px) { .contact-grid { grid-template-columns: minmax(0, 1fr); gap: 30px; } }
+
+footer { border-top: 1px solid var(--line); }
+footer .wrap {
+  display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px;
+  padding-block: 26px 40px; font-size: 0.86rem; color: var(--muted);
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="indicator" aria-hidden="true"></div>
+  <nav class="wrap nav" aria-label="Sections">
+    <a class="brand" href="#about">Elif Yılmazoğlu Kırtışoğlu</a>
+    <ul class="nav-links">
+      <li><a href="#research">Research</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#teaching">Teaching</a></li>
+      <li><a href="Elif_Yilmazoglu_Kirtisoglu_CV.pdf" target="_blank" rel="noopener">CV</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</div>
+
+<main>
+  <header class="wrap hero" id="about">
+    <div class="hero-text">
+      <p class="eyebrow">Chemistry education · STEM · Generative AI</p>
+      <h1>Elif Yılmazoğlu Kırtışoğlu</h1>
+      <p class="role"><strong>Research Assistant and PhD student</strong><br>
+        Department of Mathematics and Science Education<br>
+        Middle East Technical University (METU), Ankara</p>
+      <div class="bio">
+        <p>Elif studies how future chemistry teachers learn to plan and teach, and what changes when generative AI tools such as ChatGPT and Gemini become part of that work.</p>
+        <p>Her research covers engineering design-based STEM instruction, self-regulation, learning in informal settings such as science centres, and education for sustainable development. She holds a BS and an MSc from METU, where she has been a research assistant since 2022 and assists in courses on science teaching methods, laboratory applications, instructional technology and research methods.</p>
+      </div>
+      <ul class="profiles" aria-label="Profiles">
+        <li><a href="Elif_Yilmazoglu_Kirtisoglu_CV.pdf" target="_blank" rel="noopener">CV (PDF)</a></li>
+        <li><a href="#contact">Email</a></li>
+        <li><a href="https://scholar.google.com/citations?user=hErwIsgAAAAJ" target="_blank" rel="noopener">Google Scholar</a></li>
+        <li><a href="https://orcid.org/0000-0002-6253-2972" target="_blank" rel="noopener">ORCID</a></li>
+        <li><a href="https://www.researchgate.net/profile/Elif-Yilmazoglu" target="_blank" rel="noopener">ResearchGate</a></li>
+        <li><a href="https://www.webofscience.com/wos/author/record/AHB-8559-2022" target="_blank" rel="noopener">Web of Science</a></li>
+        <li><a href="https://avesis.metu.edu.tr/yilmazel" target="_blank" rel="noopener">METU AVESİS</a></li>
+      </ul>
+    </div>
+    <figure class="portrait">
+      <picture>
+        <source media="(max-width: 759px)" srcset="elif-head.jpg">
+        <img src="elif.jpg" width="640" height="800" alt="Elif Yılmazoğlu Kırtışoğlu, smiling, wearing a conference lanyard">
+      </picture>
+    </figure>
+  </header>
+
+  <section class="section" id="research" aria-labelledby="research-h">
+    <div class="wrap sec-grid">
+      <h2 class="sec-h" id="research-h">Research</h2>
+      <div class="sec-body">
+        <div class="themes">
+          <article class="theme" style="--c: var(--t1)">
+            <div class="theme-head"><i class="chip-sw" aria-hidden="true"></i><h3>Generative AI and technology in teacher education</h3></div>
+            <p>How pre-service chemistry teachers use ChatGPT and Gemini when planning lessons, which parts of their pedagogical content knowledge they draw on, and how teachers adopt information and communication technologies.</p>
+            <button type="button" data-theme-link="t1">Show related work</button>
+          </article>
+          <article class="theme" style="--c: var(--t2)">
+            <div class="theme-head"><i class="chip-sw" aria-hidden="true"></i><h3>Engineering design-based STEM and self-regulation</h3></div>
+            <p>Engineering design as a way into STEM, and how it supports learners’ self-regulation. Her master’s thesis studied this with pre-service chemistry teachers; current work extends it to AI-supported design with high school students.</p>
+            <button type="button" data-theme-link="t2">Show related work</button>
+          </article>
+          <article class="theme" style="--c: var(--t3)">
+            <div class="theme-head"><i class="chip-sw" aria-hidden="true"></i><h3>Learning beyond the classroom</h3></div>
+            <p>Designing chemistry learning for science centres and other informal settings, such as an acids and bases activity for the Üsküdar Science Center, and mobile learning across formal and informal environments.</p>
+            <button type="button" data-theme-link="t3">Show related work</button>
+          </article>
+          <article class="theme" style="--c: var(--t4)">
+            <div class="theme-head"><i class="chip-sw" aria-hidden="true"></i><h3>Curriculum, sustainability and international programmes</h3></div>
+            <p>How the Sustainable Development Goals appear in the national chemistry curriculum, and how pre-service chemistry teachers experience the International Baccalaureate Diploma Programme.</p>
+            <button type="button" data-theme-link="t4">Show related work</button>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="publications" aria-labelledby="pubs-h">
+    <div class="wrap sec-grid">
+      <h2 class="sec-h" id="pubs-h">Publications<small>APA 7 · her name in bold</small></h2>
+      <div class="sec-body">
+        <div class="pub-tools">
+          <div class="chips" role="group" aria-label="Filter by type">
+            <button type="button" class="chip" data-type="all" aria-pressed="true">All <span data-count="all"></span></button>
+            <button type="button" class="chip" data-type="article" aria-pressed="false">Journal articles <span data-count="article"></span></button>
+            <button type="button" class="chip" data-type="chapter" aria-pressed="false">Book chapter <span data-count="chapter"></span></button>
+            <button type="button" class="chip" data-type="progress" aria-pressed="false">In progress <span data-count="progress"></span></button>
+            <button type="button" class="chip" data-type="talk" aria-pressed="false">Presentations <span data-count="talk"></span></button>
+          </div>
+          <div class="theme-filter" id="theme-filter" hidden>
+            Showing work on <strong id="theme-filter-name"></strong>
+            <button type="button" id="theme-clear">Show all themes</button>
+          </div>
+        </div>
+
+        <div class="pub-group" data-group="article">
+          <h3 class="h3">Peer-reviewed journal articles</h3>
+          <ol class="pubs">
+            <li class="pub" data-themes="t1">
+              <span class="pub-year">2026</span>
+              <div>
+                <p class="cite">Uzuntiryaki-Kondakçı, E., Demirdöğen, B., <b>Yılmazoğlu Kırtışoğlu, E.</b>, &amp; İnceçay, İ. (2026). Using ChatGPT in chemistry lesson planning on chemical bonding: Preservice teachers’ engagement across pedagogical content knowledge components. <i>Chemistry Education Research and Practice</i>. Advance online publication.</p>
+                <p class="pub-meta"><span class="tag"><i class="chip-sw" style="--c: var(--t1)"></i>AI and technology</span><a href="https://doi.org/10.1039/d6rp00279j" target="_blank" rel="noopener">doi:10.1039/d6rp00279j</a></p>
+              </div>
+            </li>
+            <li class="pub" data-themes="t3">
+              <span class="pub-year">2026</span>
+              <div>
+                <p class="cite"><b>Yılmazoğlu, E.</b> (2026). Üsküdar Bilim Merkezi’nde asitler ve bazlar konusuna yönelik bir etkinlik tasarımı <span class="tr">[Designing an activity on acids and bases at the Üsküdar Science Center]</span>. <i>İnformal Ortamlarda Araştırmalar Dergisi</i> <span class="tr">[Journal of Research in Informal Environments]</span>, <i>11</i>(1), 116–145.</p>
+                <p class="pub-meta"><span class="tag"><i class="chip-sw" style="--c: var(--t3)"></i>Informal learning</span><span>In Turkish</span></p>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <div class="pub-group" data-group="chapter">
+          <h3 class="h3">Book chapter</h3>
+          <ol class="pubs">
+            <li class="pub" data-themes="t2 t1">
+              <span class="pub-year">2026</span>
+              <div>
+                <p class="cite">Şatgeldi, A. N., &amp; <b>Yılmazoğlu, E.</b> (2026). Assessment and feedback in STEAM education. In P. Kommers &amp; İ. Saralar (Eds.), <i>AI for STEAM in education: Thematic learning in practice</i> (pp. 329–336). Springer.</p>
+                <p class="pub-meta"><span class="tag"><i class="chip-sw" style="--c: var(--t2)"></i>STEM</span><span class="tag"><i class="chip-sw" style="--c: var(--t1)"></i>AI and technology</span><a href="https://doi.org/10.1007/978-3-032-18806-9_11" target="_blank" rel="noopener">doi:10.1007/978-3-032-18806-9_11</a></p>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <div class="pub-group" data-group="progress">
+          <h3 class="h3">In progress</h3>
+          <ol class="pubs">
+            <li class="pub" data-themes="t1">
+              <span class="pub-year">Invited</span>
+              <div>
+                <p class="cite"><b>Yılmazoğlu Kırtışoğlu, E.</b>, &amp; Karahan, E. From prompts to pedagogy: A comparative analysis of ChatGPT and Gemini in designing transfer-focused chemistry learning activities. Full paper invited for a special issue of <i>Chemistry Teacher International</i>.</p>
+                <p class="pub-meta"><span class="status">Invited</span><span class="tag"><i class="chip-sw" style="--c: var(--t1)"></i>AI and technology</span></p>
+              </div>
+            </li>
+            <li class="pub" data-themes="t4">
+              <span class="pub-year">Review</span>
+              <div>
+                <p class="cite"><b>Yılmazoğlu, E.</b>, Urlu, H. G., Yıldız, C., Soysal-Filazioğlu, C., &amp; Uzuntiryaki-Kondakçı, E. Perceptions of pre-service chemistry teachers experiencing the IB Diploma Programme. <i>Educational Academic Research</i>.</p>
+                <p class="pub-meta"><span class="status">Under review</span><span class="tag"><i class="chip-sw" style="--c: var(--t4)"></i>Curriculum</span></p>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <div class="pub-group" data-group="talk">
+          <h3 class="h3">Conference presentations (peer-reviewed abstracts)</h3>
+          <ol class="pubs">
+            <li class="pub" data-themes="t1 t3">
+              <span class="pub-year">2026</span>
+              <div>
+                <p class="cite">Karahan, E., &amp; <b>Yılmazoğlu Kırtışoğlu, E.</b> (2026, September 2–5). Formal ve informal öğrenme ortamlarında mobil öğrenme: Yapay zekâ destekli eğitim bağlamında bir literatür incelemesi <span class="tr">[Mobile learning in formal and informal learning environments: A literature review in the context of AI-supported education]</span>. <i>17th National Science and Mathematics Education Congress (UFBMEK)</i>, Muğla, Türkiye.</p>
+                <p class="pub-meta"><span class="tag"><i class="chip-sw" style="--c: var(--t1)"></i>AI and technology</span><span class="tag"><i class="chip-sw" style="--c: var(--t3)"></i>Informal learning</span></p>
+              </div>
+            </li>
+            <li class="pub" data-themes="t1">
+              <span class="pub-year">2026</span>
+              <div>
+                <p class="cite"><b>Yılmazoğlu Kırtışoğlu, E.</b>, &amp; Karahan, E. (2026, July 13–17). From prompts to pedagogy: A comparative analysis of ChatGPT and Gemini in designing transfer-oriented chemistry learning activities. <i>28th International Conference on Chemistry Education &amp; 17th European Conference on Research in Chemical Education (ICCE–ECRICE 2026)</i>, Erzurum, Türkiye (pp. 61–62).</p>
+                <p class="pub-meta"><span class="tag"><i class="chip-sw" style="--c: var(--t1)"></i>AI and technology</span></p>
+              </div>
+            </li>
+            <li class="pub" data-themes="t1">
+              <span class="pub-year">2026</span>
+              <div>
+                <p class="cite">İnceçay, İ., <b>Yılmazoğlu Kırtışoğlu, E.</b>, Uzuntiryaki-Kondakçı, E., &amp; Demirdöğen, B. (2026, July 13–17). Pre-service chemistry teachers’ interaction with ChatGPT during lesson planning in the context of pedagogical content knowledge components. <i>ICCE–ECRICE 2026</i>, Erzurum, Türkiye (pp. 73–74).</p>
+                <p class="pub-meta"><span class="tag"><i class="chip-sw" style="--c: var(--t1)"></i>AI and technology</span></p>
+              </div>
+            </li>
+            <li class="pub" data-themes="t1 t2">
+              <span class="pub-year">2026</span>
+              <div>
+                <p class="cite">Kılınç, S., <b>Yılmazoğlu Kırtışoğlu, E.</b>, İnceçay, İ., &amp; Uzuntiryaki-Kondakçı, E. (2026, April 19–22). From tool to teammate: Reimagining student–AI collaboration in engineering design-based STEM. <i>NARST 99th Annual International Conference</i>, Washington, DC, USA (p. 64).</p>
+                <p class="pub-meta"><span class="tag"><i class="chip-sw" style="--c: var(--t1)"></i>AI and technology</span><span class="tag"><i class="chip-sw" style="--c: var(--t2)"></i>STEM</span></p>
+              </div>
+            </li>
+            <li class="pub" data-themes="t1 t2">
+              <span class="pub-year">2026</span>
+              <div>
+                <p class="cite">Uzuntiryaki-Kondakçı, E., İnceçay, İ., <b>Yılmazoğlu Kırtışoğlu, E.</b>, &amp; Kılınç, S. (2026, April 19–22). Developing high school students’ self-regulation skills through an AI-supported engineering design process. <i>NARST 99th Annual International Conference</i>, Washington, DC, USA (p. 64).</p>
+                <p class="pub-meta"><span class="tag"><i class="chip-sw" style="--c: var(--t1)"></i>AI and technology</span><span class="tag"><i class="chip-sw" style="--c: var(--t2)"></i>Self-regulation</span></p>
+              </div>
+            </li>
+            <li class="pub" data-themes="t1">
+              <span class="pub-year">2025</span>
+              <div>
+                <p class="cite"><b>Yılmazoğlu, E.</b>, &amp; Uzuntiryaki-Kondakçı, E. (2025, September 8–12). Investigating teachers’ adoption of information and communication technologies in education. <i>European Conference on Educational Research (ECER 2025), Emerging Researchers’ Conference</i>, Belgrade, Serbia.</p>
+                <p class="pub-meta"><span class="tag"><i class="chip-sw" style="--c: var(--t1)"></i>AI and technology</span></p>
+              </div>
+            </li>
+            <li class="pub" data-themes="t4">
+              <span class="pub-year">2025</span>
+              <div>
+                <p class="cite"><b>Yılmazoğlu, E.</b> (2025, May 28–30). Interpreting the Sustainable Development Goals in the 9th-grade chemistry curriculum. <i>International Istanbul Congress on the Future of Education</i>, Kocaeli, Türkiye (p. 140).</p>
+                <p class="pub-meta"><span class="tag"><i class="chip-sw" style="--c: var(--t4)"></i>Sustainability</span></p>
+              </div>
+            </li>
+            <li class="pub" data-themes="t4">
+              <span class="pub-year">2024</span>
+              <div>
+                <p class="cite"><b>Yılmazoğlu, E.</b>, Uzuntiryaki-Kondakçı, E., Yıldız, C., Soysal, C., &amp; Urlu, H. G. (2024, September 4–7). Kimya öğretmen adaylarının Uluslararası Bakalorya programı hakkındaki görüşleri <span class="tr">[Pre-service chemistry teachers’ views on the International Baccalaureate programme]</span>. <i>National Science and Mathematics Education Congress (UFBMEK)</i>, Edirne, Türkiye (p. 895).</p>
+                <p class="pub-meta"><span class="tag"><i class="chip-sw" style="--c: var(--t4)"></i>International programmes</span></p>
+              </div>
+            </li>
+            <li class="pub" data-themes="t2">
+              <span class="pub-year">2019</span>
+              <div>
+                <p class="cite"><b>Yılmazoğlu, E.</b>, &amp; Uzuntiryaki-Kondakçı, E. (2019, May 2–4). Özdüzenlemenin öğrencilerin kimyasal denge kavramlarını anlamalarındaki rolü <span class="tr">[The role of self-regulation in students’ understanding of chemical equilibrium concepts]</span>. <i>National Chemistry Education Congress</i>, Ankara, Türkiye (pp. 89–90).</p>
+                <p class="pub-meta"><span class="tag"><i class="chip-sw" style="--c: var(--t2)"></i>Self-regulation</span></p>
+              </div>
+            </li>
+          </ol>
+        </div>
+        <p class="empty" id="pubs-empty" hidden>Nothing of this type yet for this theme.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="teaching" aria-labelledby="teach-h">
+    <div class="wrap sec-grid">
+      <h2 class="sec-h" id="teach-h">Teaching<small>Teaching assistant, METU</small></h2>
+      <div class="sec-body">
+        <p class="teach-note">Courses in the Department of Mathematics and Science Education, where she also leads sessions on topics within each course.</p>
+        <div class="teach-grid">
+          <div>
+            <h3 class="h3">Undergraduate</h3>
+            <ul class="courses">
+              <li><h4>Methods of Secondary Science Teaching</h4><p>Sessions on STEM education, argumentation and conceptual change.</p></li>
+              <li><h4>Laboratory Applications in Secondary Science Teaching</h4><p>Laboratory sessions on solutions, electrochemistry, and acids and bases.</p></li>
+              <li><h4>Instructional Technology and Material Development</h4><p>Sessions on prompt writing and using Gemini to create instructional materials.</p></li>
+              <li><h4>Practice Teaching</h4><p>School-based teaching practice for pre-service teachers.</p></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="h3">Graduate</h3>
+            <ul class="courses">
+              <li><h4>Research Methods and Ethics</h4><p>Graduate course on educational research methods and research ethics.</p></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact" aria-labelledby="contact-h">
+    <div class="wrap sec-grid">
+      <h2 class="sec-h" id="contact-h">Contact</h2>
+      <div class="sec-body contact-grid">
+        <div>
+          <h3 class="h3">Email</h3>
+          <div class="email-line">
+            <span class="email" id="email">yilmazel@metu.edu.tr</span>
+            <button type="button" class="copy" id="copy-email">Copy</button>
+          </div>
+          <address>
+            Department of Mathematics and Science Education<br>
+            Faculty of Education, Middle East Technical University<br>
+            06800 Çankaya, Ankara, Türkiye
+          </address>
+        </div>
+        <div>
+          <h3 class="h3">Researcher profiles</h3>
+          <ul class="idlist">
+            <li><a href="https://orcid.org/0000-0002-6253-2972" target="_blank" rel="noopener">ORCID</a><span>0000-0002-6253-2972</span></li>
+            <li><a href="https://scholar.google.com/citations?user=hErwIsgAAAAJ" target="_blank" rel="noopener">Google Scholar</a><span>hErwIsgAAAAJ</span></li>
+            <li><a href="https://www.webofscience.com/wos/author/record/AHB-8559-2022" target="_blank" rel="noopener">Web of Science</a><span>AHB-8559-2022</span></li>
+            <li><a href="https://www.researchgate.net/profile/Elif-Yilmazoglu" target="_blank" rel="noopener">ResearchGate</a><span>Elif-Yilmazoglu</span></li>
+            <li><a href="https://avesis.metu.edu.tr/yilmazel" target="_blank" rel="noopener">METU AVESİS</a><span>yilmazel</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Elif Yılmazoğlu Kırtışoğlu</span>
+    <span>Last updated November 2026</span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var THEME_NAMES = {
+    t1: "generative AI and technology",
+    t2: "engineering design-based STEM and self-regulation",
+    t3: "learning beyond the classroom",
+    t4: "curriculum, sustainability and international programmes"
+  };
+  var type = "all", theme = null;
+  var chips = document.querySelectorAll(".chip[data-type]");
+  var groups = document.querySelectorAll(".pub-group");
+  var filterBar = document.getElementById("theme-filter");
+  var filterName = document.getElementById("theme-filter-name");
+  var empty = document.getElementById("pubs-empty");
+
+  function matches(li) {
+    return !theme || li.getAttribute("data-themes").split(" ").indexOf(theme) !== -1;
+  }
+
+  function apply() {
+    var counts = { all: 0 };
+    var anyShown = false;
+    groups.forEach(function (g) {
+      var key = g.getAttribute("data-group");
+      var n = 0;
+      g.querySelectorAll(".pub").forEach(function (li) {
+        var ok = matches(li);
+        li.hidden = !ok;
+        if (ok) n++;
+      });
+      counts[key] = n;
+      counts.all += n;
+      var show = (type === "all" || type === key) && n > 0;
+      g.hidden = !show;
+      if (show) anyShown = true;
+    });
+    document.querySelectorAll("[data-count]").forEach(function (el) {
+      el.textContent = counts[el.getAttribute("data-count")] || 0;
+    });
+    chips.forEach(function (c) {
+      c.setAttribute("aria-pressed", String(c.getAttribute("data-type") === type));
+    });
+    empty.hidden = anyShown;
+    if (theme) {
+      filterName.innerHTML = '<i class="chip-sw" style="--c: var(--' + theme + ')"></i>' + THEME_NAMES[theme];
+      filterBar.hidden = false;
+    } else {
+      filterBar.hidden = true;
+    }
+  }
+
+  chips.forEach(function (c) {
+    c.addEventListener("click", function () { type = c.getAttribute("data-type"); apply(); });
+  });
+  document.querySelectorAll("[data-theme-link]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      theme = b.getAttribute("data-theme-link");
+      type = "all";
+      apply();
+      document.getElementById("publications").scrollIntoView();
+    });
+  });
+  document.getElementById("theme-clear").addEventListener("click", function () { theme = null; apply(); });
+
+  var copyBtn = document.getElementById("copy-email");
+  var emailEl = document.getElementById("email");
+  copyBtn.addEventListener("click", function () {
+    var text = emailEl.textContent.trim();
+    function done(msg) {
+      copyBtn.textContent = msg;
+      setTimeout(function () { copyBtn.textContent = "Copy"; }, 2000);
+    }
+    function fallback() {
+      var r = document.createRange();
+      r.selectNodeContents(emailEl);
+      var s = window.getSelection();
+      s.removeAllRanges(); s.addRange(r);
+      done("Selected, press Ctrl+C");
+    }
+    try {
+      navigator.clipboard.writeText(text).then(function () { done("Copied"); }, fallback);
+    } catch (e) { fallback(); }
+  });
+
+  apply();
+})();
+</script>
+</body>
+</html>
